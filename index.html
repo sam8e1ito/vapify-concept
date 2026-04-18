@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>VAPIFY | Concept Website from PixelConst Studio</title>
+        <script src="script.js" defer></script>
+        <link rel="stylesheet" href="css/main.css" />
+        <script
+            src="https://kit.fontawesome.com/dbd5a079e1.js"
+            crossorigin="anonymous"
+            defer
+        ></script>
+    </head>
+    <body>
+        <!-- Header -->
+        <header>
+            <div class="container">
+                <a class="brand" href="#hero" aria-label="Vapify home">
+                    <img
+                        width="50"
+                        src="assets/images/vapify-logo.PNG"
+                        alt="Vapify Logo"
+                    />
+                    <span class="title">Vapify</span>
+                </a>
+                <button
+                    class="burger"
+                    id="burger-menu"
+                    type="button"
+                    aria-label="Toggle navigation menu"
+                    aria-controls="main-nav"
+                    aria-expanded="false"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="main-nav" aria-label="Main Navigation">
+                    <a href="#hero">Home</a>
+                    <a href="#about-us">About Us</a>
+                    <a href="#products">Products</a>
+                    <a href="#products">Flavors</a>
+                </nav>
+                <button id="shop-now-btn" type="button">Shop Now</button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="section" id="hero">
+            <div class="container">
+                <div>
+                    <h1 id="h1"></h1>
+                    <p>
+                        Discover premium vaping products with flavors designed
+                        to match your lifestyle.
+                    </p>
+                    <button id="browse-products-btn" type="button">
+                        Browse Products
+                    </button>
+                </div>
+                <img width="500" src="assets/images/hero.PNG" alt="hero img" />
+            </div>
+            <div class="leaf leaf-1"></div>
+            <div class="leaf leaf-2"></div>
+            <div class="leaf leaf-3"></div>
+            <div class="leaf leaf-4"></div>
+            <div class="leaf leaf-5"></div>
+            <div class="leaf leaf-6"></div>
+            <div class="leaf leaf-7"></div>
+            <div class="leaf leaf-8"></div>
+            <div class="divider-1">
+                <svg
+                    data-name="Layer 1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 1200 120"
+                    preserveAspectRatio="none"
+                >
+                    <path
+                        d="M600,112.77C268.63,112.77,0,65.52,0,7.23V120H1200V7.23C1200,65.52,931.37,112.77,600,112.77Z"
+                        class="shape-fill"
+                    ></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="section" id="about-us">
+            <div class="container">
+                <hr />
+                <h2>Why Choose Vapify?</h2>
+                <div class="cards">
+                    <article class="card">
+                        <i class="fa-solid fa-medal" aria-hidden="true"></i>
+                        <div>
+                            <h3>High Quality</h3>
+                            <p>Safe and reliable devices made to last.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <i class="fa-brands fa-envira" aria-hidden="true"></i>
+                        <div>
+                            <h3>Incredible Flavors</h3>
+                            <p>A wide range of tasty options.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <i class="fa-brands fa-sketch" aria-hidden="true"></i>
+                        <div>
+                            <h3>Youthful Style</h3>
+                            <p>Modern and sleek designs.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="section" id="products">
+            <div class="container">
+                <hr />
+                <h2>Popular Products</h2>
+
+                <div class="product-grid">
+                    <article id="chill-mint" class="product-card">
+                        <h3>ChillMint</h3>
+                        <img
+                            width="100"
+                            src="assets/images/ChillMint.PNG"
+                            alt="ChillMint"
+                        />
+                        <p>Ice + Mint</p>
+                    </article>
+
+                    <article id="berry-mix" class="product-card">
+                        <h3>Berries</h3>
+                        <img
+                            width="100"
+                            height="210"
+                            src="assets/images/BerryMix.PNG"
+                            alt="BerryMix"
+                        />
+                        <p>Berries Mix</p>
+                    </article>
+
+                    <article id="peach-buzz" class="product-card">
+                        <h3>Peach</h3>
+                        <img
+                            width="100"
+                            src="assets/images/PeachBuzz.PNG"
+                            alt="PeachBuzz"
+                        />
+                        <p>Peach + Nectarine</p>
+                    </article>
+
+                    <article id="fresh-mango" class="product-card">
+                        <h3>Mango</h3>
+                        <img
+                            width="100"
+                            height="230"
+                            src="assets/images/FreshMango.PNG"
+                            alt="FreshMango"
+                        />
+                        <p>Mango + Ice</p>
+                    </article>
+                </div>
+
+                <button id="products-view-all-btn" type="button">
+                    View All Flavors
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="subscribe">
+            <h3>Do not Miss Out!</h3>
+            <p class="subscribe-copy">
+                Sign up for exclusive offers and updates.
+            </p>
+            <form id="subscribe-form" novalidate>
+                <label class="sr-only" for="subscribe-email">Email</label>
+                <input
+                    id="subscribe-email"
+                    type="email"
+                    placeholder="Enter your email"
+                    required
+                    autocomplete="email"
+                />
+                <button type="submit">Subscribe</button>
+            </form>
+            <small>This is a demo form. No data is stored or sent.</small>
+
+            <div id="social-media">
+                <span>Follow Us</span>
+                <a href="#" aria-label="Instagram"
+                    ><i class="fa-brands fa-square-instagram"></i
+                ></a>
+                <a href="#" aria-label="X (Twitter)"
+                    ><i class="fa-brands fa-square-x-twitter"></i
+                ></a>
+                <a href="#" aria-label="YouTube"
+                    ><i class="fa-brands fa-square-youtube"></i
+                ></a>
+            </div>
+        </footer>
+        <div class="footer-legal-info">
+            <a href="assets/Impressum.pdf" download>Impressum</a>
+            <a href="assets/Datenschutz.pdf" download>Datenschutz</a>
+            <span>© 2026 Vapify. This website is a concept.</span>
+        </div>
+    </body>
+</html>

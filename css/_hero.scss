@@ -1,0 +1,102 @@
+#hero {
+    overflow: hidden;
+}
+
+#hero .container {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+}
+
+#hero h1 {
+    font-size: clamp(2.35rem, 7vw, 5rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    max-width: none;
+    white-space: nowrap;
+    margin-bottom: 1rem;
+}
+
+#hero p {
+    font-size: clamp(1rem, 1.2vw, 1.2rem);
+    color: var(--text-muted);
+    max-width: 36rem;
+    margin-bottom: 1.8rem;
+}
+
+#hero img {
+    width: min(100%, 540px);
+    border-radius: 1.25rem;
+    margin: 0 auto;
+    box-shadow: none;
+    mix-blend-mode: multiply;
+    opacity: 0.96;
+}
+
+.leaf {
+    position: absolute;
+    width: 6rem;
+    aspect-ratio: 1;
+    background: rgba(138, 168, 142, 0.28);
+    border-radius: 0 80px;
+    opacity: 0;
+    filter: blur(0.2px);
+    animation: fadeIn 1.4s ease forwards;
+    pointer-events: none;
+}
+
+.leaf.leaf-1 {
+    top: -0.2rem;
+    left: -1.8rem;
+    transform: rotate(30deg);
+    animation-delay: 0.2s;
+}
+
+.leaf.leaf-2 {
+    top: -0.5rem;
+    left: 0rem;
+    transform: rotate(-5deg) scale(0.95);
+    animation-delay: 0.45s;
+}
+
+.leaf.leaf-3 {
+    top: -2rem;
+    left: 0.3rem;
+    transform: rotate(-40deg) scale(0.9);
+    animation-delay: 0.7s;
+}
+
+.leaf.leaf-4 {
+    right: 9rem;
+    bottom: -3rem;
+    transform: rotate(-22deg);
+    animation-delay: 0.3s;
+}
+
+.leaf.leaf-5 {
+    right: 8rem;
+    bottom: -1rem;
+    transform: rotate(10deg) scale(0.95);
+    animation-delay: 0.55s;
+}
+
+.leaf.leaf-6 {
+    right: 6.4rem;
+    bottom: 0rem;
+    transform: rotate(40deg) scale(0.85);
+    animation-delay: 0.8s;
+}
+
+.leaf.leaf-7 {
+    right: 4.5rem;
+    bottom: 0rem;
+    transform: rotate(72deg) scale(0.8);
+    animation-delay: 1.05s;
+}
+
+.leaf.leaf-8 {
+    right: 3.4rem;
+    bottom: -1rem;
+    transform: rotate(100deg) scale(0.78);
+    animation-delay: 1.15s;
+}
